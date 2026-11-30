@@ -11,21 +11,20 @@ keywords = ["dioxus", "animation", "motion", "physics", "timeline"]
 categories = ["gui", "visualization", "multimedia"]
 
 [dependencies]
-dioxus = { version = "0.7.0", default-features = false, features = ["hooks", "signals", "macro", "html"] }
+dioxus = { version = "0.8.0-alpha.4", default-features = false, features = ["hooks", "signals", "macro", "html"] }
 kinetocore = "0.3.0"
-oxidase = { git = "https://github.com/techton7/oxidase.git", tag = "oxidase-v0.2.1" }
+oxidase = { version = "0.4.10", git = "https://github.com/techton7/oxidase.git", tag = "oxidase-v0.4.10" }
 
 [features]
 default = []
 native = ["oxidase/native"]
-blitz-host = ["native", "oxidase/blitz-host"]
 
 [dev-dependencies]
-dioxus = { version = "0.7.0", default-features = false, features = ["minimal"] }
+dioxus = { version = "0.8.0-alpha.4", default-features = false, features = ["minimal"] }
 web-time = "1.1"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dev-dependencies]
-dioxus-native = { git = "https://github.com/techton7/blitz.git", tag = "techton-main-v0.2.6" }
+dioxus-native = { git = "https://github.com/techton7/blitz.git", tag = "techton-main-v0.3.12" }
 
 [profile.dev.package."*"]
 opt-level = 3
