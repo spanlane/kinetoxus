@@ -4,16 +4,19 @@ version = "0.2.0"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/techton7/kinetoxus"
+homepage = "https://github.com/techton7/kinetoxus"
+documentation = "https://docs.rs/kinetoxus"
 authors = ["Techton <contact@techton.io>"]
 description = "Pure Rust, high-performance physics & timeline motion platform for Dioxus (DOM & WGPU)."
 readme = "README.md"
 keywords = ["dioxus", "animation", "motion", "physics", "timeline"]
 categories = ["gui", "visualization", "multimedia"]
+exclude = [".github/**", "release-plz.toml", "assets/input.css", "assets/tailwind.css"]
 
 [dependencies]
 dioxus = { version = "0.8.0-alpha.4", default-features = false, features = ["hooks", "signals", "macro", "html"] }
 kinetocore = "0.3.0"
-oxidase = { version = "0.4.10", git = "https://github.com/techton7/oxidase.git", tag = "oxidase-v0.4.10" }
+oxidase = "0.4.11"
 
 [features]
 default = []
