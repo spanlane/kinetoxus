@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/techton7/kinetoxus/main/assets/icon.svg" alt="kinetoxus logo" width="160" height="160" />
+  <img src="https://raw.githubusercontent.com/spanlane/kinetoxus/main/assets/icon.svg" alt="kinetoxus logo" width="160" height="160" />
 </p>
 
 <h1 align="center">kinetoxus</h1>
@@ -11,14 +11,14 @@
 <p align="center">
   <a href="https://crates.io/crates/kinetoxus"><img src="https://img.shields.io/crates/v/kinetoxus.svg" alt="Crates.io" /></a>
   <a href="https://docs.rs/kinetoxus"><img src="https://docs.rs/kinetoxus/badge.svg" alt="docs.rs" /></a>
-  <a href="https://github.com/techton7/kinetoxus/blob/main/LICENSE-MIT"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg" alt="License" /></a>
+  <a href="https://github.com/spanlane/kinetoxus/blob/main/LICENSE-MIT"><img src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg" alt="License" /></a>
 </p>
 
 ---
 
-**Kinetoxus** is a pure Rust motion facade and multi-target animation platform built for the [Dioxus](https://dioxuslabs.com) ecosystem. Built on top of [`kinetocore`](https://github.com/techton7/kinetocore), it provides component-scoped Dioxus hooks for tweens, analytical springs, multi-track timelines, and gesture continuations across DOM and WGPU targets.
+**Kinetoxus** is a pure Rust motion facade and multi-target animation platform built for the [Dioxus](https://dioxuslabs.com) ecosystem. Built on top of [`kinetocore`](https://github.com/spanlane/kinetocore), it provides component-scoped Dioxus hooks for tweens, analytical springs, multi-track timelines, and gesture continuations across DOM and WGPU targets.
 
-With **zero JavaScript animation dependencies**, `kinetoxus` shares frame timing via [`oxidase`](https://github.com/techton7/oxidase) across Web (`wasm32`) and native/headless environments.
+With **zero JavaScript animation dependencies**, `kinetoxus` shares frame timing via [`oxidase`](https://github.com/spanlane/oxidase) across Web (`wasm32`) and native/headless environments.
 
 ## Features
 
@@ -89,14 +89,14 @@ pub fn AnimatedButton() -> Element {
 
 ## Ecosystem
 
-- [`kinetocore`](https://github.com/techton7/kinetocore): Pure Rust, framework-agnostic physics and multi-track timeline engine.
-- [`oxidase`](https://github.com/techton7/oxidase): Cross-platform Dioxus runtime utilities and shared frame scheduler.
+- [`kinetocore`](https://github.com/spanlane/kinetocore): Pure Rust, framework-agnostic physics and multi-track timeline engine.
+- [`oxidase`](https://github.com/spanlane/oxidase): Cross-platform Dioxus runtime utilities and shared frame scheduler.
 
 ## License
 
 Dual-licensed under either of:
 
-- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/techton7/kinetoxus/blob/main/LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
-- MIT License ([LICENSE-MIT](https://github.com/techton7/kinetoxus/blob/main/LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
+- Apache License, Version 2.0 ([LICENSE-APACHE](https://github.com/spanlane/kinetoxus/blob/main/LICENSE-APACHE) or <http://www.apache.org/licenses/LICENSE-2.0>)
+- MIT License ([LICENSE-MIT](https://github.com/spanlane/kinetoxus/blob/main/LICENSE-MIT) or <http://opensource.org/licenses/MIT>)
 
 at your option.
